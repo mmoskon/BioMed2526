@@ -1,0 +1,13 @@
+cobra
+corda
+ipykernel
+jupyter
+jupyterlab
+matplotlib
+numpy
+pandas
+python-libsbml
+scipy
+matplotlib
+seaborn
+openpyxl
